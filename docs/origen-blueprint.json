@@ -44,10 +44,17 @@
       "sha256_fuente": "3970a78fdf5b5c75cf684d3368add3847d77b41d767b80e49d62bb0e3232d4cc",
       "sha256_destino": "ea8fea4097cd20ad0d9c8c58c07a0c3005097c9f88e4db05a6cb97572b4a13ff",
       "adaptacion": "Workflow de validación offline solicitado para este repositorio."
+    },
+    {
+      "origen": "plantillas/base/docs/operacion/seguimiento-de-pr.md",
+      "destino": "docs/operacion/seguimiento-de-pr.md",
+      "sha256_fuente": "d2ee49ff51379e4b54986fb9626c2565f13d3aae5bd402ad4e2625857f2d8569",
+      "sha256_destino": "d2ee49ff51379e4b54986fb9626c2565f13d3aae5bd402ad4e2625857f2d8569",
+      "adaptacion": "Guía incorporada de Blueprint 2.4.0, commit b79f4699b67e0ff087b1f80aad8fc0b3a238b097. Se conserva el contrato local."
     }
   ],
   "adaptaciones": [
-    "AGENTS raíz exige leer el contrato local, procedimiento y registro al retomar y antes de publicar, y una consulta remota vigente en ambos puntos; el pin solo acredita procedencia.",
+    "Instalación histórica, sustituida por el contrato vigente: AGENTS raíz exigía leer la procedencia y consultar Blueprint al retomar y antes de publicar. Los campos de seguimiento documentan el mecanismo previo. La consulta actual requiere un encargo explícito.",
     "CLAUDE.md es un puente de una línea a AGENTS.md.",
     "Consultor copiado byte exacto a la ruta local apropiada; procedimiento adaptado al proyecto.",
     "Las ocho pruebas fuente se adaptan a la estructura local; se agregan pruebas de validación del pin real y del hash de la copia del consultor.",
