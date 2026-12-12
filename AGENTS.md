@@ -11,6 +11,15 @@ Contrato breve derivado de Blueprint 2.0. El producto, su alcance, decisiones y 
 - Commits con prefijo `[claude]`, `[codex]` o `[manual]` y trailer `Origin: claude|codex|human`. `git add -- <rutas>` explícitas; nunca force-push ni `--no-verify`. Fusionar una PR solo con autorización explícita.
 - Secretos y datos reales fuera de Git y de los logs.
 
+## Publicación
+
+Prepara y valida el cambio del encargo. Antes de cada push, informa al
+propietario del cambio, repo y rama. Pide permiso salvo que el encargo ya
+autorice ese push. Usa rama y PR salvo vía directa permitida por el repo y
+autorizada por el propietario. Consulta las PR del mismo alcance, sigue sus
+checks y comunica el bloqueo o que está lista. Fusiona solo con autorización
+expresa. [Procedimiento](docs/operacion/seguimiento-de-pr.md).
+
 ## Blueprint
 
 No consultar Blueprint al iniciar, retomar, publicar ni cerrar una tarea. Solo por encargo explícito de mantenimiento o para incorporar un recurso; entonces seguir `docs/operacion/actualizar-desde-blueprint.md`. La procedencia está en `docs/origen-blueprint.json`.
